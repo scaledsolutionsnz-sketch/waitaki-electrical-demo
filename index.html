@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Waitaki Electrical | Registered Electricians, Oamaru</title>
-<meta name="description" content="Registered electricians for Oamaru and the Waitaki — homes, farms and businesses. Switchboards, rewires, lighting, EV chargers, solar and 24/7 emergency callouts. Call 0800 277 244.">
+<meta name="description" content="Registered electricians for Oamaru and the Waitaki, homes, farms and businesses. Switchboards, rewires, lighting, EV chargers, solar and 24/7 emergency callouts. Call 0800 277 244.">
 <meta name="theme-color" content="#0e1626">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:title" content="Waitaki Electrical | Registered Electricians, Oamaru">
-<meta property="og:description" content="Registered electricians for Oamaru and the Waitaki. Homes, farms and businesses — 24/7 emergency callouts.">
+<meta property="og:description" content="Registered electricians for Oamaru and the Waitaki. Homes, farms and businesses, 24/7 emergency callouts.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://waitaki-electrical-demo.vercel.app/img/w-fleet.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -28,6 +28,8 @@ body{margin:0;font-family:'IBM Plex Sans',system-ui,sans-serif;color:var(--text)
 img{max-width:100%;display:block;image-orientation:from-image}
 h1,h2,h3,h4{font-family:'Outfit',sans-serif;color:var(--ink);line-height:1.12;margin:0;font-weight:700;letter-spacing:-.02em}
 a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.btn:active{transform:translateY(1px) scale(.99)}
 .wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 22px}
 .eyebrow{font-family:'Outfit',sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:12.5px;color:var(--accent);margin:0 0 14px}
 .section{padding:88px 0}
@@ -78,7 +80,7 @@ header.nav{position:sticky;top:0;z-index:900;background:rgba(255,255,255,.9);bac
 .hero-slide.on{opacity:1}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,rgba(9,14,26,.9) 8%,rgba(9,14,26,.66) 48%,rgba(9,14,26,.42) 100%)}
 .hero-in{position:relative;z-index:3;padding:120px 0 96px;color:#fff}
-.hero .eyebrow{color:#8fb0ff}
+.hero .eyebrow{color:#8fd8c2}
 .hero h1{color:#fff;font-size:clamp(34px,6vw,60px);font-weight:800;max-width:15ch}
 .hero p.sub{color:#cdd6e8;font-size:clamp(16.5px,2.1vw,20px);max-width:52ch;margin:20px 0 30px}
 .hero-cta{display:flex;flex-wrap:wrap;gap:14px}
@@ -266,7 +268,7 @@ footer{background:#0a1120;color:#93a0ba;padding:56px 0 30px}
   <div class="wrap hero-in">
     <p class="eyebrow">Oamaru &amp; the Waitaki · Registered Electricians</p>
     <h1>Registered electricians for Oamaru and the Waitaki.</h1>
-    <p class="sub">Homes, farms and businesses across the district — switchboards, rewires, lighting, EV chargers and solar. Tidy work, clear quotes, and 24/7 emergency callouts when the power goes down.</p>
+    <p class="sub">Homes, farms and businesses across the district, switchboards, rewires, lighting, EV chargers and solar. Tidy work, clear quotes, and 24/7 emergency callouts when the power goes down.</p>
     <div class="hero-cta">
       <a href="#contact" class="btn btn-primary">Get a quote
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
@@ -277,7 +279,7 @@ footer{background:#0a1120;color:#93a0ba;padding:56px 0 30px}
       </a>
     </div>
     <img class="hero-sticker" src="img/master-electricians.png" alt="Member, Master Electricians, Electrical Contractors Association of NZ" width="170" loading="lazy">
-    <div class="rating">
+    <a class="rating" href="#reviews">
       <span class="stars" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
@@ -285,61 +287,43 @@ footer{background:#0a1120;color:#93a0ba;padding:56px 0 30px}
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
       </span>
-      <span><b>Rated 5.0 on Google</b><small>Verified reviews from Waitaki locals</small></span>
-    </div>
+      <span><b>Google reviews</b><small>From Waitaki locals, read them below</small></span>
+    </a>
   </div>
 </section>
 
-<!-- trust strip -->
-<section class="trust">
-  <div class="wrap trust-grid">
-    <div class="trust-item">
-      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
-      <div><h4>Local to Oamaru</h4><p>Based on Torridge Street and working right across the Waitaki district.</p></div>
-    </div>
-    <div class="trust-item">
-      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
-      <div><h4>24/7 emergency callouts</h4><p>Lost power or a fault after hours? We answer and get to you fast.</p></div>
-    </div>
-    <div class="trust-item">
-      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
-      <div><h4>Registered &amp; certified</h4><p>Every job done to standard and signed off — no shortcuts on safety.</p></div>
-    </div>
-  </div>
-</section>
 
 <!-- services -->
 <section class="section" id="services">
   <div class="wrap">
     <div class="head reveal">
-      <p class="eyebrow">What we do</p>
       <h2>Electrical work for homes, farms and businesses.</h2>
-      <p>From a dodgy switchboard to a full rewire, new lighting or an EV charger — one registered team for the lot, across Oamaru and the wider Waitaki.</p>
+      <p>From a dodgy switchboard to a full rewire, new lighting or an EV charger, one registered team for the lot, across Oamaru and the wider Waitaki.</p>
     </div>
     <div class="svc-grid">
       <article class="card reveal">
         <div class="ph"><img src="img/w-board.jpg" alt="A freshly wired Schneider switchboard upgrade" loading="lazy" width="900" height="563"></div>
-        <div class="body"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg>Switchboard Upgrades &amp; Rewires</h3><p>Old fuses or a tired board replaced with a modern, safe switchboard — plus full and partial rewires for older Oamaru homes.</p></div>
+        <div class="body"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg>Switchboard Upgrades &amp; Rewires</h3><p>Old fuses or a tired board replaced with a modern, safe switchboard, plus full and partial rewires for older Oamaru homes.</p></div>
       </article>
       <article class="card reveal">
         <div class="ph"><img src="img/w-hallway.jpg" alt="Recessed hallway lighting in a new Oamaru home" loading="lazy" width="900" height="563"></div>
-        <div class="body"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2h6c0-.8.4-1.5 1-2A7 7 0 0 0 12 2z"/></svg>Lighting Design &amp; Install</h3><p>LED upgrades, downlights, outdoor and security lighting — brighter, tidier and cheaper to run, inside and out.</p></div>
+        <div class="body"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2h6c0-.8.4-1.5 1-2A7 7 0 0 0 12 2z"/></svg>Lighting Design &amp; Install</h3><p>LED upgrades, downlights, outdoor and security lighting, brighter, tidier and cheaper to run, inside and out.</p></div>
       </article>
       <article class="card reveal">
         <div class="ph"><img src="img/svc-ev.jpg" alt="Electric vehicle charger being plugged in" loading="lazy" width="900" height="563"></div>
-        <div class="body"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 21V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v16M4 21h14M15 9h2a2 2 0 0 1 2 2v4a1.5 1.5 0 0 0 3 0V8l-2-2"/></svg>EV Charger Installation</h3><p>Home and workplace EV chargers installed and certified — sized to your car and your board, ready for the drive south.</p></div>
+        <div class="body"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 21V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v16M4 21h14M15 9h2a2 2 0 0 1 2 2v4a1.5 1.5 0 0 0 3 0V8l-2-2"/></svg>EV Charger Installation</h3><p>Home and workplace EV chargers installed and certified, sized to your car and your board, ready for the drive south.</p></div>
       </article>
       <article class="card reveal">
         <div class="ph"><img src="img/w-solar.jpg" alt="Solar mounting rails going in on a North Otago farm" loading="lazy" width="900" height="563"></div>
-        <div class="body"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v3M12 19v3M5 12H2M22 12h-3M5 5l2 2M17 17l2 2M17 7l2-2M5 19l2-2"/><circle cx="12" cy="12" r="4"/></svg>Solar &amp; Battery Systems</h3><p>Grid-tied solar and battery storage for homes and farm sheds — cut the power bill and keep the lights on in a cut.</p></div>
+        <div class="body"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v3M12 19v3M5 12H2M22 12h-3M5 5l2 2M17 17l2 2M17 7l2-2M5 19l2-2"/><circle cx="12" cy="12" r="4"/></svg>Solar &amp; Battery Systems</h3><p>Grid-tied solar and battery storage for homes and farm sheds, cut the power bill and keep the lights on in a cut.</p></div>
       </article>
       <article class="card reveal">
         <div class="ph"><img src="img/w-prewire.jpg" alt="A tidy prewire and junction box in new framing" loading="lazy" width="900" height="563"></div>
-        <div class="body"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M12 3v6M6 9h12l1 6a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4z"/></svg>Testing, Inspection &amp; Compliance</h3><p>Pre-purchase checks, RCD testing and Certificates of Compliance — proof the wiring is safe and up to code.</p></div>
+        <div class="body"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M12 3v6M6 9h12l1 6a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4z"/></svg>Testing, Inspection &amp; Compliance</h3><p>Pre-purchase checks, RCD testing and Certificates of Compliance, proof the wiring is safe and up to code.</p></div>
       </article>
       <article class="card reveal">
         <div class="ph"><img src="img/w-meter.jpg" alt="A rural meter box rewired on a farm shed" loading="lazy" width="900" height="563"></div>
-        <div class="body"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h7l-1 8 10-12h-7z"/></svg>Fault Finding &amp; 24/7 Callouts</h3><p>Tripping breakers, dead circuits, burning smells — we track down the fault and make it safe, day or night.</p></div>
+        <div class="body"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h7l-1 8 10-12h-7z"/></svg>Fault Finding &amp; 24/7 Callouts</h3><p>Tripping breakers, dead circuits, burning smells, we track down the fault and make it safe, day or night.</p></div>
       </article>
     </div>
   </div>
@@ -353,13 +337,12 @@ footer{background:#0a1120;color:#93a0ba;padding:56px 0 30px}
       <span class="about-tag">Oamaru born &amp; based</span>
     </div>
     <div class="reveal">
-      <p class="eyebrow">About Waitaki Electrical</p>
       <h2>A local sparky who turns up and does it properly.</h2>
-      <p>Waitaki Electrical is an Oamaru-based team led by Richard, working across the district — from town villas and new builds to farm sheds and small commercial sites. We keep it straightforward: honest advice, a clear quote before we start, and a job left tidy.</p>
-      <p>Because we're local, an emergency callout isn't a two-day wait. Register a fault and we'll get someone out — day, night or weekend.</p>
+      <p>Waitaki Electrical is an Oamaru-based team led by Richard, working across the district, from town villas and new builds to farm sheds and small commercial sites. We keep it straightforward: honest advice, a clear quote before we start, and a job left tidy.</p>
+      <p>Because we're local, an emergency callout isn't a two-day wait. Register a fault and we'll get someone out, day, night or weekend.</p>
       <ul class="checklist">
         <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Locally owned and operated in Oamaru</li>
-        <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Registered electricians — work certified and signed off</li>
+        <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Registered electricians, work certified and signed off</li>
         <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>Clear quotes, tidy work, no mess left behind</li>
       </ul>
     </div>
@@ -370,9 +353,8 @@ footer{background:#0a1120;color:#93a0ba;padding:56px 0 30px}
 <section class="section" id="crew">
   <div class="wrap">
     <div class="head reveal">
-      <p class="eyebrow">Meet the team</p>
       <h2>The people on the tools.</h2>
-      <p>A small local crew — you'll deal with the same faces from quote to sign-off.</p>
+      <p>A small local crew, you'll deal with the same faces from quote to sign-off.</p>
     </div>
     <div class="crew-grid">
       <div class="crew-card reveal">
@@ -393,7 +375,7 @@ footer{background:#0a1120;color:#93a0ba;padding:56px 0 30px}
         <div class="avatar">A</div>
         <h3>Apprentice Electrician</h3>
         <div class="role">On the Tools</div>
-        <p>Learning the trade the right way — trained and supervised on every job.</p>
+        <p>Learning the trade the right way, trained and supervised on every job.</p>
       </div>
     </div>
   </div>
@@ -403,9 +385,8 @@ footer{background:#0a1120;color:#93a0ba;padding:56px 0 30px}
 <section class="section bone" id="reviews">
   <div class="wrap">
     <div class="head reveal">
-      <p class="eyebrow">Reviews</p>
-      <h2>Rated 5.0 by Waitaki locals.</h2>
-      <p>Waitaki Electrical holds a 5.0 rating on Google. The reviews below are illustrative examples in our customers' words while we gather more online.</p>
+      <h2>What Waitaki locals say.</h2>
+      <p>The reviews below are illustrative examples written for this demo. Your real Google reviews load here once connected.</p>
     </div>
     <div class="rev-grid">
       <div class="rev-card reveal">
@@ -443,7 +424,6 @@ footer{background:#0a1120;color:#93a0ba;padding:56px 0 30px}
 <!-- review banner -->
 <section class="section dark rev-banner">
   <div class="wrap">
-    <p class="eyebrow" style="color:#8fb0ff">Happy with our work?</p>
     <h2>Two minutes on Google helps other locals find us.</h2>
     <p>If Waitaki Electrical sorted you out, a quick review means the world to a small local team. It takes a moment and it goes straight to our Google page.</p>
     <a href="https://www.google.com/maps/search/?api=1&query=Waitaki+Electrical+Oamaru" target="_blank" rel="noopener" class="btn btn-primary">Leave us a Google review
@@ -456,9 +436,8 @@ footer{background:#0a1120;color:#93a0ba;padding:56px 0 30px}
 <section class="section dark" id="contact">
   <div class="wrap">
     <div class="head reveal" style="max-width:640px">
-      <p class="eyebrow" style="color:#8fb0ff">Get in touch</p>
       <h2>Need a sparky? Give Richard a call.</h2>
-      <p style="color:#b8c2d6">Quotes are free and there's no call-out charge to talk it through. For emergencies, phone anytime — we're on 24/7.</p>
+      <p style="color:#b8c2d6">Quotes are free and there's no call-out charge to talk it through. For emergencies, phone anytime, we're on 24/7.</p>
     </div>
     <div class="contact-grid">
       <div class="reveal">
@@ -468,7 +447,7 @@ footer{background:#0a1120;color:#93a0ba;padding:56px 0 30px}
         </div>
         <div class="info-row">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></div>
-          <div><b>Email</b><a href="#contact" data-gmail data-user="richard" data-domain="waitakielectrical.co.nz" data-su="Electrical%20enquiry%20%E2%80%94%20Waitaki%20Electrical" data-body="Hi%20Richard%2C%0A%0AI%27d%20like%20a%20quote%20for%20some%20electrical%20work.%0A%0AAddress%3A%0AWhat%20I%20need%3A%0APreferred%20time%3A%0A%0AThanks">richard@waitakielectrical.co.nz</a></div>
+          <div><b>Email</b><a href="#contact" data-gmail data-user="richard" data-domain="waitakielectrical.co.nz" data-su="Electrical%20enquiry%20-%20Waitaki%20Electrical" data-body="Hi%20Richard%2C%0A%0AI%27d%20like%20a%20quote%20for%20some%20electrical%20work.%0A%0AAddress%3A%0AWhat%20I%20need%3A%0APreferred%20time%3A%0A%0AThanks">richard@waitakielectrical.co.nz</a></div>
         </div>
         <div class="info-row">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
@@ -490,11 +469,11 @@ footer{background:#0a1120;color:#93a0ba;padding:56px 0 30px}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.94.35 1.85.66 2.73a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.35-1.35a2 2 0 0 1 2.11-.45c.88.31 1.79.53 2.73.66A2 2 0 0 1 22 16.92z"/></svg>
           Call 0800 277 244
         </a>
-        <a href="#contact" class="btn btn-line" data-gmail data-user="richard" data-domain="waitakielectrical.co.nz" data-su="Electrical%20enquiry%20%E2%80%94%20Waitaki%20Electrical" data-body="Hi%20Richard%2C%0A%0AI%27d%20like%20a%20quote%20for%20some%20electrical%20work.%0A%0AAddress%3A%0AWhat%20I%20need%3A%0APreferred%20time%3A%0A%0AThanks">
+        <a href="#contact" class="btn btn-line" data-gmail data-user="richard" data-domain="waitakielectrical.co.nz" data-su="Electrical%20enquiry%20-%20Waitaki%20Electrical" data-body="Hi%20Richard%2C%0A%0AI%27d%20like%20a%20quote%20for%20some%20electrical%20work.%0A%0AAddress%3A%0AWhat%20I%20need%3A%0APreferred%20time%3A%0A%0AThanks">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
           Email us about your job
         </a>
-        <div class="hrs"><b>After-hours emergency?</b> Phone the number above any time — we answer 24/7 for power faults and safety issues.</div>
+        <div class="hrs"><b>After-hours emergency?</b> Phone the number above any time, we answer 24/7 for power faults and safety issues.</div>
       </div>
     </div>
   </div>
@@ -513,7 +492,7 @@ footer{background:#0a1120;color:#93a0ba;padding:56px 0 30px}
     <div class="foot-top">
       <div>
         <div class="foot-brand"><img src="img/logo-white.png" alt="Waitaki Electrical Ltd" style="height:52px;width:auto;display:block"></div>
-        <p>Registered electricians for Oamaru and the Waitaki district — homes, farms and businesses. 24/7 emergency callouts.</p>
+        <p>Registered electricians for Oamaru and the Waitaki district, homes, farms and businesses. 24/7 emergency callouts.</p>
         <div class="foot-socials">
           <a href="https://www.facebook.com/waitakielect/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg></a>
           <a href="https://www.instagram.com/explore/tags/waitakielectrical/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></a>
