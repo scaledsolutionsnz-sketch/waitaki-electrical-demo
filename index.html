@@ -17,7 +17,8 @@
 <style>
 :root{
   --ink:#0e1626; --ink-2:#16233a; --bg:#ffffff; --bone:#f4f7fc;
-  --accent:#1f5bff; --accent-600:#1749d6; --accent-soft:#e8eefff2;
+  --accent:#12a37f; --accent-600:#0d8467; --accent-soft:#e6f6f1;
+  --grad:linear-gradient(120deg,#1f9ed9 0%,#14a7a2 48%,#1cab6b 100%);
   --text:#1a2233; --muted:#5b6478; --line:#e6eaf2; --radius:16px;
   --shadow:0 18px 40px -24px rgba(14,22,38,.35);
 }
@@ -36,8 +37,8 @@ a{color:inherit;text-decoration:none}
 .lead{color:var(--muted);font-size:18px;max-width:620px}
 .btn{display:inline-flex;align-items:center;gap:9px;font-family:'Outfit',sans-serif;font-weight:600;font-size:15.5px;padding:14px 24px;border-radius:12px;cursor:pointer;border:1px solid transparent;transition:transform .15s ease,box-shadow .2s ease,background .2s ease;min-height:48px}
 .btn svg{width:18px;height:18px}
-.btn-primary{background:var(--accent);color:#fff;box-shadow:0 12px 26px -14px rgba(31,91,255,.85)}
-.btn-primary:hover{background:var(--accent-600);transform:translateY(-2px)}
+.btn-primary{background:var(--grad);color:#fff;box-shadow:0 12px 26px -14px rgba(31,91,255,.85)}
+.btn-primary:hover{filter:brightness(.94);background:var(--grad);transform:translateY(-2px)}
 .btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.28)}
 .btn-ghost:hover{background:rgba(255,255,255,.16);transform:translateY(-2px)}
 .btn-dark{background:var(--ink);color:#fff}
@@ -81,6 +82,7 @@ header.nav{position:sticky;top:0;z-index:900;background:rgba(255,255,255,.9);bac
 .hero h1{color:#fff;font-size:clamp(34px,6vw,60px);font-weight:800;max-width:15ch}
 .hero p.sub{color:#cdd6e8;font-size:clamp(16.5px,2.1vw,20px);max-width:52ch;margin:20px 0 30px}
 .hero-cta{display:flex;flex-wrap:wrap;gap:14px}
+.hero-sticker{margin-top:26px;width:170px;height:auto;display:block;border-radius:12px;box-shadow:0 14px 34px -18px rgba(0,0,0,.55)}
 .rating{margin-top:30px;display:inline-flex;align-items:center;gap:13px;padding:12px 18px;border-radius:14px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(9px);max-width:100%}
 .stars{display:inline-flex;gap:2px;color:#ffc24b}
 .stars svg{width:16px;height:16px}
@@ -219,7 +221,7 @@ footer{background:#0a1120;color:#93a0ba;padding:56px 0 30px}
 
 <!-- opening animation -->
 <div id="intro"><div class="intro-mark">
-  <svg class="bolt" viewBox="0 0 64 64" aria-hidden="true"><path d="M35 6 L16 37 h12 l-5 21 24-33 H37 z" fill="#1f5bff"/></svg>
+  <svg class="bolt" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f9ed9"/><stop offset=".5" stop-color="#14a7a2"/><stop offset="1" stop-color="#1cab6b"/></linearGradient></defs><path d="M35 6 L16 37 h12 l-5 21 24-33 H37 z" fill="url(#bg2)"/></svg>
   <span>Waitaki Electrical</span>
 </div></div>
 
@@ -227,8 +229,7 @@ footer{background:#0a1120;color:#93a0ba;padding:56px 0 30px}
 <header class="nav">
   <div class="wrap nav-in">
     <a href="#top" class="brand">
-      <svg class="bolt" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0e1626"/><path d="M35 8 L18 36 h11 l-4 20 22-30 H36 z" fill="#1f5bff"/></svg>
-      Waitaki Electrical
+      <img src="img/logo-dark.png" alt="Waitaki Electrical Ltd" style="height:46px;width:auto;display:block">
     </a>
     <nav class="nav-links">
       <a href="#services">Services</a>
@@ -277,6 +278,7 @@ footer{background:#0a1120;color:#93a0ba;padding:56px 0 30px}
         Call 0800 277 244
       </a>
     </div>
+    <img class="hero-sticker" src="img/master-electricians.png" alt="Member, Master Electricians, Electrical Contractors Association of NZ" width="170" loading="lazy">
     <div class="rating">
       <span class="stars" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
@@ -512,10 +514,7 @@ footer{background:#0a1120;color:#93a0ba;padding:56px 0 30px}
   <div class="wrap">
     <div class="foot-top">
       <div>
-        <div class="foot-brand">
-          <svg class="bolt" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1f5bff"/><path d="M35 8 L18 36 h11 l-4 20 22-30 H36 z" fill="#fff"/></svg>
-          Waitaki Electrical
-        </div>
+        <div class="foot-brand"><img src="img/logo-white.png" alt="Waitaki Electrical Ltd" style="height:52px;width:auto;display:block"></div>
         <p>Registered electricians for Oamaru and the Waitaki district — homes, farms and businesses. 24/7 emergency callouts.</p>
         <div class="foot-socials">
           <a href="https://www.facebook.com/waitakielect/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg></a>
