@@ -171,6 +171,17 @@ header.nav{position:sticky;top:0;z-index:900;background:rgba(255,255,255,.9);bac
 .contact-actions .hrs{margin-top:18px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);color:#a7b2c8;font-size:14px}
 .contact-actions .hrs b{color:#fff;font-family:'Outfit',sans-serif}
 
+/* FAQ (18 Dec 2026) */
+.faq-wrap{max-width:880px}
+.faq-list{display:grid;gap:12px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius)}
+.faq-item summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 22px;font-family:'Outfit',sans-serif;font-weight:600;font-size:17px;line-height:1.4;color:var(--ink)}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary svg{width:20px;height:20px;flex:0 0 20px;color:var(--accent);transition:transform .2s}
+.faq-item[open] summary svg{transform:rotate(180deg)}
+.faq-item summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:var(--radius)}
+.faq-item p{margin:0;padding:0 22px 20px;color:var(--muted);font-size:16px}
+
 /* map */
 .map-wrap{padding:0 0 88px}
 .map-wrap iframe{width:100%;height:420px;border:0;border-radius:var(--radius);box-shadow:var(--shadow);display:block}
@@ -218,6 +229,7 @@ footer{background:#0a1120;color:#93a0ba;padding:56px 0 30px}
   #intro{transition:none}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What electrical work do you do?","acceptedAnswer":{"@type":"Answer","text":"Switchboard upgrades and rewires, lighting design and install, EV charger installation, solar and battery systems, testing, inspection and compliance, and fault finding with 24/7 callouts. We work on homes, farms and businesses."}},{"@type":"Question","name":"Which areas do you cover?","acceptedAnswer":{"@type":"Answer","text":"We're based at 6A Torridge Street in Oamaru and work across the Waitaki district, from town villas and new builds to farm sheds and small commercial sites."}},{"@type":"Question","name":"Are you registered electricians?","acceptedAnswer":{"@type":"Answer","text":"Yes. Our team are registered electricians, and our work is certified and signed off. We're also a member of Master Electricians (Electrical Contractors Association of NZ)."}},{"@type":"Question","name":"Do you do emergency callouts?","acceptedAnswer":{"@type":"Answer","text":"Yes, 24/7. If the power goes down or you have a safety issue, phone 0800 277 244 any time, day, night or weekend. Because we're local, an emergency callout isn't a two-day wait."}},{"@type":"Question","name":"Can you replace an old fuse board or rewire an older home?","acceptedAnswer":{"@type":"Answer","text":"Yes. We replace old fuses or a tired board with a modern, safe switchboard, and we do full and partial rewires for older Oamaru homes."}},{"@type":"Question","name":"Do you install EV chargers?","acceptedAnswer":{"@type":"Answer","text":"Yes. We install and certify home and workplace EV chargers, sized to your car and your switchboard."}},{"@type":"Question","name":"Do you install solar panels and batteries?","acceptedAnswer":{"@type":"Answer","text":"Yes. We install grid-tied solar and battery storage for homes and farm sheds, to cut the power bill and keep the lights on in a power cut."}},{"@type":"Question","name":"Can you do electrical inspections and Certificates of Compliance?","acceptedAnswer":{"@type":"Answer","text":"Yes. We do pre-purchase checks, RCD testing and Certificates of Compliance, so you have proof the wiring is safe and up to code."}},{"@type":"Question","name":"How do I get a quote?","acceptedAnswer":{"@type":"Answer","text":"Call 0800 277 244 or email us with the details of your job. Quotes are free and there's no call-out charge to talk it through. Office hours are Monday to Friday, 7:30am to 5pm."}}]}]}</script>
 </head>
 <body>
 
@@ -238,6 +250,7 @@ footer{background:#0a1120;color:#93a0ba;padding:56px 0 30px}
       <a href="#about">About</a>
       <a href="#crew">Our Team</a>
       <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
       <a href="#contact">Contact</a>
     </nav>
     <div class="nav-cta">
@@ -254,6 +267,7 @@ footer{background:#0a1120;color:#93a0ba;padding:56px 0 30px}
     <a href="#about">About</a>
     <a href="#crew">Our Team</a>
     <a href="#reviews">Reviews</a>
+    <a href="#faq">FAQ</a>
     <a href="#contact">Contact</a>
     <a href="tel:+64800277244" class="btn btn-line">Call 0800 277 244</a>
     <a href="#contact" class="btn btn-primary">Get a quote</a>
@@ -429,6 +443,27 @@ footer{background:#0a1120;color:#93a0ba;padding:56px 0 30px}
     <a href="https://www.google.com/maps/search/?api=1&query=Waitaki+Electrical+Oamaru" target="_blank" rel="noopener" class="btn btn-primary">Leave us a Google review
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
     </a>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section bone faq" id="faq">
+  <div class="wrap faq-wrap">
+    <div class="head reveal">
+      <h2>Common questions.</h2>
+      <p>Quick answers about electrical work with Waitaki Electrical in Oamaru and the Waitaki.</p>
+    </div>
+    <div class="faq-list reveal">
+      <details class="faq-item" open><summary><span>What electrical work do you do?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>Switchboard upgrades and rewires, lighting design and install, EV charger installation, solar and battery systems, testing, inspection and compliance, and fault finding with 24/7 callouts. We work on homes, farms and businesses.</p></details>
+      <details class="faq-item"><summary><span>Which areas do you cover?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>We're based at 6A Torridge Street in Oamaru and work across the Waitaki district, from town villas and new builds to farm sheds and small commercial sites.</p></details>
+      <details class="faq-item"><summary><span>Are you registered electricians?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>Yes. Our team are registered electricians, and our work is certified and signed off. We're also a member of Master Electricians (Electrical Contractors Association of NZ).</p></details>
+      <details class="faq-item"><summary><span>Do you do emergency callouts?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>Yes, 24/7. If the power goes down or you have a safety issue, phone 0800 277 244 any time, day, night or weekend. Because we're local, an emergency callout isn't a two-day wait.</p></details>
+      <details class="faq-item"><summary><span>Can you replace an old fuse board or rewire an older home?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>Yes. We replace old fuses or a tired board with a modern, safe switchboard, and we do full and partial rewires for older Oamaru homes.</p></details>
+      <details class="faq-item"><summary><span>Do you install EV chargers?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>Yes. We install and certify home and workplace EV chargers, sized to your car and your switchboard.</p></details>
+      <details class="faq-item"><summary><span>Do you install solar panels and batteries?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>Yes. We install grid-tied solar and battery storage for homes and farm sheds, to cut the power bill and keep the lights on in a power cut.</p></details>
+      <details class="faq-item"><summary><span>Can you do electrical inspections and Certificates of Compliance?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>Yes. We do pre-purchase checks, RCD testing and Certificates of Compliance, so you have proof the wiring is safe and up to code.</p></details>
+      <details class="faq-item"><summary><span>How do I get a quote?</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><p>Call 0800 277 244 or email us with the details of your job. Quotes are free and there's no call-out charge to talk it through. Office hours are Monday to Friday, 7:30am to 5pm.</p></details>
+    </div>
   </div>
 </section>
 
